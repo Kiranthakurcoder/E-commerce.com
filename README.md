@@ -1,12 +1,26 @@
-# React + Vite
+# E-Commerce Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack E-commerce web application built with **React.js** for the frontend and **Express.js** (Node.js) for the backend API. It provides a seamless shopping experience with dynamic product listings and a smooth user interface.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** [Yahan apna live link daalo, agar deploy kiya hai toh]
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- 🛍️ **Dynamic Product Listing:** Browse through various categories and products.
+- 🔍 **Search & Filter:** Easily find products with a responsive search bar.
+- 🛒 **Shopping Cart:** Add, remove, and manage items in the cart.
+- 📱 **Fully Responsive:** Optimized for mobile, tablet, and desktop screens.
+- ⚡ **Fast Performance:** Built with Vite for an ultra-fast development and production build.
+- 🔗 **API Integration:** Connects seamlessly with a custom Express.js backend.
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
+- **Frontend:** React.js, Vite, JavaScript (ES6+)
+- **Styling:** CSS3 / Tailwind CSS (jo bhi use kiya ho)
+- **Backend:** Node.js, Express.js (API)
+- **State Management:** React Context API / Redux (if applicable)
 
-If you are developing a production application, we recommend using TypeScript and enable type-aware lint rules. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 💻 Run Locally
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Kiranthakurcoder/E-commerce.com.git
+   cd E-commerce.com
